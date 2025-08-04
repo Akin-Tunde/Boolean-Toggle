@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "flip",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "state",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"BooleanToggle.sol": "Toggle"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 100
+		},
+		"remappings": []
+	},
+	"sources": {
+		"BooleanToggle.sol": {
+			"keccak256": "0xbd50f23ae9cb5395521ac63f9d40eb5e1afca284aea9e3c517905a7a6cc3869e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://388e8b4c1c48a1fd9fcd87b0b702225957aa93f47627e54b0072c14b0c4cd36f",
+				"dweb:/ipfs/QmPuMYb1abrRsN1YhsZEujfYtLETYPQ8xBsH5AZtAVBfZ3"
+			]
+		}
+	},
+	"version": 1
+}
